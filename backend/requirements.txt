@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+authlib
+itsdangerous
+python-multipart
+httpx
+python-dotenv
+TextLoader
+docx2txt
+beautifulsoup4
+unstructured
+langchain
+langchain-community
+langchain-text-splitters
+langchain-anthropic
+langchain-pinecone
+langchain-huggingface
+sentence-transformers
+pinecone-client
+pypdf
+streamlit requests

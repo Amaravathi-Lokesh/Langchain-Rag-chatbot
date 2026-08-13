@@ -1,0 +1,6 @@
+frontend/.streamlit
+venv
+__pycache__/
+.env
+WorkFlow
+documents
